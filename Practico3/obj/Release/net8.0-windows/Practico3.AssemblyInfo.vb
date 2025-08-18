@@ -16,7 +16,7 @@ Imports System.Reflection
 <Assembly: System.Reflection.AssemblyCompanyAttribute("Practico3"),  _
  Assembly: System.Reflection.AssemblyConfigurationAttribute("Release"),  _
  Assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0"),  _
- Assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0"),  _
+ Assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+944e8e7b1b2d51618b7a26290eb37829bdc56585"),  _
  Assembly: System.Reflection.AssemblyProductAttribute("Practico3"),  _
  Assembly: System.Reflection.AssemblyTitleAttribute("Practico3"),  _
  Assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0"),  _

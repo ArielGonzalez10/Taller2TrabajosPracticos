@@ -3,12 +3,24 @@
   "WorkspaceRootPath": "C:\\Users\\ariel\\source\\trabajosPracticosTaller2\\Practico3\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{AE889A37-8B3C-4C6A-AD27-E56405EF140C}|Practico3.vbproj|c:\\users\\ariel\\source\\trabajospracticostaller2\\practico3\\my project\\application.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{AE889A37-8B3C-4C6A-AD27-E56405EF140C}|Practico3.vbproj|solutionrelative:my project\\application.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{AE889A37-8B3C-4C6A-AD27-E56405EF140C}|Practico3.vbproj|c:\\users\\ariel\\source\\trabajospracticostaller2\\practico3\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
       "RelativeMoniker": "D:0:0:{AE889A37-8B3C-4C6A-AD27-E56405EF140C}|Practico3.vbproj|solutionrelative:form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
     },
     {
       "AbsoluteMoniker": "D:0:0:{AE889A37-8B3C-4C6A-AD27-E56405EF140C}|Practico3.vbproj|c:\\users\\ariel\\source\\trabajospracticostaller2\\practico3\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
       "RelativeMoniker": "D:0:0:{AE889A37-8B3C-4C6A-AD27-E56405EF140C}|Practico3.vbproj|solutionrelative:form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE889A37-8B3C-4C6A-AD27-E56405EF140C}|Practico3.vbproj|c:\\users\\ariel\\source\\trabajospracticostaller2\\practico3\\peque\u00F1osistema.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{AE889A37-8B3C-4C6A-AD27-E56405EF140C}|Practico3.vbproj|solutionrelative:peque\u00F1osistema.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE889A37-8B3C-4C6A-AD27-E56405EF140C}|Practico3.vbproj|c:\\users\\ariel\\source\\trabajospracticostaller2\\practico3\\peque\u00F1osistema.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{AE889A37-8B3C-4C6A-AD27-E56405EF140C}|Practico3.vbproj|solutionrelative:peque\u00F1osistema.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,35 +30,75 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 3,
           "Children": [
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
-            },
-            {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "Form1.vb",
               "DocumentMoniker": "C:\\Users\\ariel\\source\\trabajosPracticosTaller2\\Practico3\\Form1.vb",
               "RelativeDocumentMoniker": "Form1.vb",
               "ToolTip": "C:\\Users\\ariel\\source\\trabajosPracticosTaller2\\Practico3\\Form1.vb",
               "RelativeToolTip": "Form1.vb",
-              "ViewState": "AgIAAAkAAAAAAAAAAAD4vxwAAAAQAAAAAAAAAA==",
+              "ViewState": "AgIAADEAAAAAAAAAAAAcwEMAAAA2AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
-              "WhenOpened": "2025-08-10T14:53:02.643Z",
+              "WhenOpened": "2025-08-18T00:47:42.932Z",
+              "IsPinned": true,
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Form1.vb [Dise\u00F1o]",
               "DocumentMoniker": "C:\\Users\\ariel\\source\\trabajosPracticosTaller2\\Practico3\\Form1.vb",
               "RelativeDocumentMoniker": "Form1.vb",
               "ToolTip": "C:\\Users\\ariel\\source\\trabajosPracticosTaller2\\Practico3\\Form1.vb [Dise\u00F1o]",
               "RelativeToolTip": "Form1.vb [Dise\u00F1o]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
-              "WhenOpened": "2025-08-10T14:52:53.914Z",
+              "WhenOpened": "2025-08-17T22:27:12.283Z",
+              "IsPinned": true,
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Application.Designer.vb",
+              "DocumentMoniker": "C:\\Users\\ariel\\source\\trabajosPracticosTaller2\\Practico3\\My Project\\Application.Designer.vb",
+              "RelativeDocumentMoniker": "My Project\\Application.Designer.vb",
+              "ToolTip": "C:\\Users\\ariel\\source\\trabajosPracticosTaller2\\Practico3\\My Project\\Application.Designer.vb",
+              "RelativeToolTip": "My Project\\Application.Designer.vb",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAmwCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-08-18T02:47:07.529Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Peque\u00F1oSistema.vb",
+              "DocumentMoniker": "C:\\Users\\ariel\\source\\trabajosPracticosTaller2\\Practico3\\Peque\u00F1oSistema.vb",
+              "RelativeDocumentMoniker": "Peque\u00F1oSistema.vb",
+              "ToolTip": "C:\\Users\\ariel\\source\\trabajosPracticosTaller2\\Practico3\\Peque\u00F1oSistema.vb",
+              "RelativeToolTip": "Peque\u00F1oSistema.vb",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAvwFYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-08-18T03:09:21.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Peque\u00F1oSistema.vb [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\ariel\\source\\trabajosPracticosTaller2\\Practico3\\Peque\u00F1oSistema.vb",
+              "RelativeDocumentMoniker": "Peque\u00F1oSistema.vb",
+              "ToolTip": "C:\\Users\\ariel\\source\\trabajosPracticosTaller2\\Practico3\\Peque\u00F1oSistema.vb [Dise\u00F1o]",
+              "RelativeToolTip": "Peque\u00F1oSistema.vb [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-08-18T03:06:18.27Z",
               "EditorCaption": " [Dise\u00F1o]"
             }
           ]

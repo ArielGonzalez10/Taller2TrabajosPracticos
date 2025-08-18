@@ -1,5 +1,5 @@
 ﻿<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()>
-Partial Class Form1
+Partial Class PequeñoFormulario
     Inherits System.Windows.Forms.Form
 
     'Form overrides dispose to clean up the component list.
@@ -22,6 +22,7 @@ Partial Class Form1
     'Do not modify it using the code editor.
     <System.Diagnostics.DebuggerStepThrough()>
     Private Sub InitializeComponent()
+        Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(PequeñoFormulario))
         LNya = New Label()
         LModificar = New Label()
         LDni = New Label()
@@ -116,20 +117,26 @@ Partial Class Form1
         ' 
         ' TGuardar
         ' 
+        TGuardar.Image = My.Resources.Resources.vintage
+        TGuardar.ImageAlign = ContentAlignment.MiddleLeft
         TGuardar.Location = New Point(38, 441)
         TGuardar.Name = "TGuardar"
-        TGuardar.Size = New Size(114, 77)
+        TGuardar.Size = New Size(91, 61)
         TGuardar.TabIndex = 8
         TGuardar.Text = "Guardar"
+        TGuardar.TextAlign = ContentAlignment.MiddleRight
         TGuardar.UseVisualStyleBackColor = True
         ' 
         ' TEliminar
         ' 
-        TEliminar.Location = New Point(161, 441)
+        TEliminar.Image = My.Resources.Resources.garbage
+        TEliminar.ImageAlign = ContentAlignment.MiddleLeft
+        TEliminar.Location = New Point(157, 441)
         TEliminar.Name = "TEliminar"
-        TEliminar.Size = New Size(98, 77)
+        TEliminar.Size = New Size(98, 61)
         TEliminar.TabIndex = 9
         TEliminar.Text = "Eliminar"
+        TEliminar.TextAlign = ContentAlignment.MiddleRight
         TEliminar.UseVisualStyleBackColor = True
         ' 
         ' Panel1
@@ -193,11 +200,14 @@ Partial Class Form1
         ' 
         ' PictureBox1
         ' 
+        PictureBox1.Image = My.Resources.Resources.LogoVaron
+        PictureBox1.InitialImage = CType(resources.GetObject("PictureBox1.InitialImage"), Image)
         PictureBox1.Location = New Point(255, 88)
         PictureBox1.Name = "PictureBox1"
         PictureBox1.Size = New Size(117, 138)
         PictureBox1.TabIndex = 11
         PictureBox1.TabStop = False
+        PictureBox1.UseWaitCursor = True
         ' 
         ' RBVaron
         ' 
@@ -232,14 +242,17 @@ Partial Class Form1
         ' 
         ' TSalir
         ' 
-        TSalir.Location = New Point(280, 441)
+        TSalir.Image = My.Resources.Resources._exit
+        TSalir.ImageAlign = ContentAlignment.MiddleLeft
+        TSalir.Location = New Point(273, 441)
         TSalir.Name = "TSalir"
-        TSalir.Size = New Size(75, 23)
+        TSalir.Size = New Size(84, 61)
         TSalir.TabIndex = 15
         TSalir.Text = "Salir"
+        TSalir.TextAlign = ContentAlignment.MiddleRight
         TSalir.UseVisualStyleBackColor = True
         ' 
-        ' Form1
+        ' PequeñoFormulario
         ' 
         AutoScaleDimensions = New SizeF(7F, 15F)
         AutoScaleMode = AutoScaleMode.Font
@@ -252,7 +265,7 @@ Partial Class Form1
         Controls.Add(Panel1)
         Controls.Add(TEliminar)
         Controls.Add(TGuardar)
-        Name = "Form1"
+        Name = "PequeñoFormulario"
         Text = "Pequeño Formulario"
         Panel1.ResumeLayout(False)
         Panel1.PerformLayout()

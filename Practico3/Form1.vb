@@ -1,10 +1,10 @@
-﻿Public Class Form1
+﻿Public Class PequeñoFormulario
     Private Sub Label1_Click(sender As Object, e As EventArgs) Handles LNya.Click
 
     End Sub
 
     Private Sub TGuardar_Click(sender As Object, e As EventArgs) Handles TGuardar.Click
-        TGuardar.BackgroundImage = Image.FromFile("C:\Users\ariel\source\trabajosPracticosTaller2\Practico3\My Project\imagenes\guardar.jpg")
+        'TGuardar.BackgroundImage = Image.FromFile("C:\Users\ariel\source\trabajosPracticosTaller2\Practico3\My Project\imagenes\guardar.jpg")
         TGuardar.BackgroundImageLayout = ImageLayout.Stretch
         If String.IsNullOrWhiteSpace(TDni.Text) Or String.IsNullOrWhiteSpace(TNombre.Text) OrElse String.IsNullOrWhiteSpace(TApellido.Text) Then
             MsgBox("Debe completar todos los campos", MsgBoxStyle.Critical)
@@ -25,7 +25,7 @@
     End Sub
 
     Private Sub Eliminar_Click(sender As Object, e As EventArgs) Handles TEliminar.Click
-        TEliminar.BackgroundImage = Image.FromFile("C:\Users\ariel\source\trabajosPracticosTaller2\Practico3\My Project\imagenes\eliminar.jpg")
+        'TEliminar.BackgroundImage = Image.FromFile("C:\Users\ariel\source\trabajosPracticosTaller2\Practico3\My Project\imagenes\eliminar.jpg")
         TEliminar.BackgroundImageLayout = ImageLayout.Stretch
         Dim ask As MsgBoxResult
         ask = MsgBox("Esta a punto de eliminar el Cliente " & LModificar.Text, MsgBoxStyle.YesNo + MsgBoxStyle.Exclamation, "Confirmar Eliminacion")
@@ -65,7 +65,8 @@
 
     Private Sub RadioButton1_CheckedChanged(sender As Object, e As EventArgs) Handles RBMujer.CheckedChanged
         If RBMujer.Checked Then
-            PictureBox1.Image = Image.FromFile("C:\Users\ariel\source\trabajosPracticosTaller2\Practico3\My Project\imagenes\LogoMujer.jpg")
+            PictureBox1.Image = My.Resources.LogoMujer
+            PictureBox1.SizeMode = PictureBoxSizeMode.StretchImage
 
         End If
     End Sub
@@ -76,7 +77,20 @@
 
     Private Sub RBVaron_CheckedChanged(sender As Object, e As EventArgs) Handles RBVaron.CheckedChanged
         If RBVaron.Checked Then
-            PictureBox1.Image = Image.FromFile("C:\Users\ariel\source\trabajosPracticosTaller2\Practico3\My Project\imagenes\LogoVaron.jpg")
+            PictureBox1.Image = My.Resources.LogoVaron
+            PictureBox1.SizeMode = PictureBoxSizeMode.StretchImage
         End If
+    End Sub
+
+    Private Sub LModificar_Click(sender As Object, e As EventArgs) Handles LModificar.Click
+
+    End Sub
+
+    Private Sub PictureBox1_Click(sender As Object, e As EventArgs) Handles PictureBox1.Click
+        PictureBox1.BackgroundImageLayout = ImageLayout.Stretch
+    End Sub
+
+    Private Sub TSalir_Click(sender As Object, e As EventArgs) Handles TSalir.Click
+        Me.Close()
     End Sub
 End Class
